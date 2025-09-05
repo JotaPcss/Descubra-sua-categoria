@@ -1,0 +1,91 @@
+* {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #e6f0ff, #f8fbff);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        section {
+            background: white;
+            display: flex;
+            border-radius: 16px;
+            padding: 15px;
+            justify-content: center;
+            margin: auto;
+            box-shadow: 8px 8px 10px rgba(0, 0, 0, 0.384);
+        }
+
+        div#res {
+            background-color: white;
+            width: 90%;
+            max-width: 500px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            padding: 25px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+        
+        button, input[type="button"] {
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            width: 100%;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        
+        button:hover, input[type="button"]:hover {
+            background-color: #3ad293;
+        }
+    
+        label {
+            display: inline-block;
+            margin-bottom: 5px;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+        
+        input[type="number"], input[type="date"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        
+        .radio-group {
+            margin: 15px 0;
+            text-align: left;
+        }
+        
+        .radio-sex{
+            margin-bottom: 10px;
+        }
+        
+        input[type="radio"] {
+            width: auto;
+            margin-right: 8px;
+        }

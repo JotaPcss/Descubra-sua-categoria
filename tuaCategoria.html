@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Categoria</title>
+    <link rel="stylesheet" href="tuaCategoria.css">
+</head>
+<body>
+    <header>
+        <h1>Descubra sua categoria na IBJJF</h1>
+    </header>
+    
+    <section>
+        <div id="res">
+            <p>Ano de Nascimento: 
+                <input type="date" name="date" id="data">
+            </p>
+            <p>Peso: 
+                <input type="number" name="peso" id="peso" min="0" placeholder="KG">
+            </p>
+            
+            <div class="radio-group">
+                <div class="radio-sex">
+                    <input type="radio" name="sex" id="mas" checked>
+                    <label for="mas">Masculino</label>
+                    <input type="radio" name="sex" id="fem">
+                    <label for="fem">Feminino</label> 
+                </div>
+            </div>
+            
+            <p>
+                <input type="button" value="Verificar" onclick="verificar()">
+            </p>
+        </div>
+    </section>
+
+    <script src="tuaCategoria.js"></script>
+</body>
+</html>
